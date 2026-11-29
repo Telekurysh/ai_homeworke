@@ -4,4 +4,4 @@
 
 [Вторая домашка](hw02_classification.ipynb)
 
-[nhtnmz домашка](hw03_svm.ipynb)
+[Третья домашка](hw03_svm.ipynb)
